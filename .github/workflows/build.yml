@@ -19,7 +19,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v5
 
       - name: Extract project
-        run: unzip -o net_creator_android_source.zip -d project
+        run: unzip -o NetCreator-Updated.zip -d project
 
       - name: Fix Java and Kotlin targets
         run: |
